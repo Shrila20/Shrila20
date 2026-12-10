@@ -18,17 +18,14 @@ I'm a postgraduate computer applications student interested in software developm
 - Features live camera monitoring and parking availability detection.
 - Technologies: Python, OpenCV, Flask, Vite.
 
-**2. AI Resume Validator**
-- A project involving Python, data analysis and machine learning.
-
-**3. CloudLearn – E-Learning Platform**
+**2. CloudLearn – E-Learning Platform**
 - A cloud-based learning and course management platform.
 - Technologies: Node.js, MySQL and JavaScript.
 
-**4. Wildfire Detection System**
+**3. Wildfire Detection System**
 - A wildfire detection project using Python and computer vision.
 
-**5. Hydrosense – Smart Irrigation System**
+**4. Hydrosense – Smart Irrigation System**
 - A smart irrigation and water management system with monitoring and scheduling features.
 
 ### 🌱 Currently Learning
